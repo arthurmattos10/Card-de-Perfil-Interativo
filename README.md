@@ -30,6 +30,30 @@ Este projeto foi desenvolvido em **React** com **Vite** com o objetivo de pratic
 
 ---
 
+▶️ Como Executar o Projeto
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/arthurmattos10/Card-de-Perfil-Interativo.git
+Acesse a pasta do projeto:
+
+bash
+Copiar código
+cd Card-de-Perfil-Interativo
+Instale as dependências:
+
+bash
+Copiar código
+npm install
+Execute o servidor de desenvolvimento:
+
+bash
+Copiar código
+npm run dev
+Abra no navegador:
+
+Copiar código
+http://localhost:5173/
 
 
 Entrega atividade Card de perfil interativo!
