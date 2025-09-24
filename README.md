@@ -38,21 +38,17 @@ Este projeto foi desenvolvido em **React** com **Vite** com o objetivo de pratic
 Acesse a pasta do projeto:
 
 bash
-Copiar código
 cd Card-de-Perfil-Interativo
 Instale as dependências:
 
-bash
-Copiar código
+```bash
 npm install
 Execute o servidor de desenvolvimento:
 
-bash
-Copiar código
+```bash
 npm run dev
-Abra no navegador:
 
-Copiar código
+```Abra no navegador:
 http://localhost:5173/
 
 
